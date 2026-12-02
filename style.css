@@ -62,11 +62,11 @@ ul {
 }
 a {
   color: rgba(0,0,0,1);
-  }
+}
 @media (max-width: 600px) {
   body {font-size: 12px;}
   .wska {padding: 105px;}
   .wska p {font-size: 26px; top: 140px;} 
   .seat {padding: 100px 0px 20px 0px;}
-  html {background-size: 95%;}
+  html {background-size: cover;}
 }
