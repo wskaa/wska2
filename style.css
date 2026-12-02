@@ -70,5 +70,8 @@ a {
   .wska {padding: 105px;}
   .wska p {font-size: 26px; top: 140px;} 
   .seat {padding: 100px 0px 20px 0px;}
-  html {background-size: cover;}
+  html {background-color: rgba(255, 255, 255, 0.2);
+        background-image: url("./tlo.jpg");
+        background-blend-mode: lighten;
+        background-size: cover;}
 }
