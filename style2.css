@@ -27,16 +27,16 @@ p {
 }
 .main {
   padding: 20px 70px 20px 70px;
-  text-align: left;
-  word-break:break-all;
-}
-.main p {  
-  position: relative;
+  text-align: justify;
+  text-justify: auto;
 }
  a {
   color: rgba(0,0,0,1);
   font-weight: bold;
   }
+h {
+  font-weight: bold;
+}
 @media (max-width: 600px) {
   body {font-size: 12px;}
 }
