@@ -6,7 +6,7 @@ html {
 html {
   background-image: url("./tlo.jpg");
   background-size: contain;
-  background-color: rgba(255, 255, 255, 0.3);
+  background-color: rgba(255, 255, 255, 0.5);
   background-blend-mode: lighten;
 }
 body {
@@ -23,7 +23,7 @@ div {
   text-align: left;
 }
 .wska {
-  padding: 90px;
+  padding: 125px;
 }
 .wska p {  
   font-family: 'Times New Roman', serif;
@@ -31,7 +31,7 @@ div {
   text-align: center;
   font-weight: bold;
   position: relative;
-  top: 145px;
+  top: 180px;
 }
 .list {
   text-align: center;
