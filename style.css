@@ -7,7 +7,7 @@
 html {
   background-color: rgba(255, 255, 255, 0.5);
   background-image: url("./tlo.jpg");
-  background-blend-mode: lighten;
+  /* background-blend-mode: lighten; */
   background-size: cover; 
   background-attachment: scroll;
 }
