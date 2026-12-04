@@ -10,7 +10,7 @@ html {
   /* background-blend-mode: lighten; */
   background-image: linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.5)), url("./tlo.jpg");
   background-size: cover; 
-  background-attachment: scroll;
+  /*background-attachment: scroll;*/
 }
 body {
   color: black;
